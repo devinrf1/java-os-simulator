@@ -1,0 +1,16 @@
+# Compiled Java files
+out/
+*.class
+
+# Local IDE settings
+.idea/
+*.iml
+.vscode/
+
+# Files generated while running the simulator
+swapfile.bin
+shared.txt
+
+# Operating system files
+.DS_Store
+Thumbs.db
